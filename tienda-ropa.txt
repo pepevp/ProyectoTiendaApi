@@ -1,0 +1,10 @@
+tienda-ropa/
+├── front/
+│   ├── index.html            <- Página de inicio
+│   ├── productos.html        <- Listado de productos y filtrado por categorías
+│   ├── detalleproducto.html  <- Plantilla para el detalle de un producto
+│   ├── js/
+│   │   └── index.js          <- Lógica JavaScript (Fetch, Local Storage, Interacción)
+│   ├── estilos/
+│   │   └── estilos.scss      <- Archivo fuente de SCSS
+└── back/                     <- Aquí iría tu API REST (ej. archivos PHP o simulaciones JSON)
